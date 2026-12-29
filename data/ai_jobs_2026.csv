@@ -1,0 +1,121 @@
+job_id,role,experience_level,work_mode,salary_usd,weekly_hours
+AI-1001,Machine Learning Engineer,Senior,Hybrid,148104,43
+AI-1002,AI Engineer,Entry-Level,Onsite,89633,45
+AI-1003,AI Engineer,Senior,Onsite,152352,39
+AI-1004,AI Engineer,Mid-Level,Hybrid,105200,39
+AI-1005,Machine Learning Engineer,Entry-Level,Remote,74373,35
+AI-1006,Data Scientist,Entry-Level,Hybrid,67644,42
+AI-1007,Machine Learning Engineer,Entry-Level,Remote,75197,45
+AI-1008,AI Engineer,Mid-Level,Remote,121892,37
+AI-1009,AI Engineer,Senior,Remote,151879,46
+AI-1010,Machine Learning Engineer,Mid-Level,Remote,125907,42
+AI-1011,AI Engineer,Entry-Level,Remote,73927,35
+AI-1012,AI Engineer,Senior,Remote,164748,35
+AI-1013,AI Engineer,Senior,Remote,166656,45
+AI-1014,Data Scientist,Senior,Remote,148286,40
+AI-1015,Data Scientist,Mid-Level,Remote,113578,40
+AI-1016,AI Engineer,Mid-Level,Hybrid,118423,46
+AI-1017,AI Engineer,Mid-Level,Hybrid,130963,43
+AI-1018,Machine Learning Engineer,Mid-Level,Remote,120696,40
+AI-1019,AI Engineer,Mid-Level,Onsite,112724,36
+AI-1020,Data Scientist,Entry-Level,Remote,68532,39
+AI-1021,NLP Engineer,Senior,Hybrid,158056,43
+AI-1022,AI Engineer,Senior,Hybrid,153383,40
+AI-1023,AI Engineer,Mid-Level,Onsite,95758,43
+AI-1024,AI Engineer,Entry-Level,Remote,80709,43
+AI-1025,Machine Learning Engineer,Mid-Level,Remote,119851,35
+AI-1026,AI Engineer,Entry-Level,Remote,82481,51
+AI-1027,AI Engineer,Entry-Level,Onsite,72402,40
+AI-1028,Machine Learning Engineer,Senior,Remote,169142,45
+AI-1029,AI Engineer,Mid-Level,Remote,133241,47
+AI-1030,Machine Learning Engineer,Entry-Level,Onsite,67075,39
+AI-1031,AI Engineer,Mid-Level,Hybrid,119073,40
+AI-1032,AI Engineer,Mid-Level,Remote,114644,48
+AI-1033,NLP Engineer,Entry-Level,Remote,76146,44
+AI-1034,Data Scientist,Senior,Hybrid,139140,42
+AI-1035,AI Engineer,Senior,Onsite,145479,46
+AI-1036,AI Engineer,Mid-Level,Onsite,119003,43
+AI-1037,Machine Learning Engineer,Entry-Level,Remote,81810,45
+AI-1038,AI Engineer,Entry-Level,Hybrid,93926,43
+AI-1039,Data Scientist,Entry-Level,Hybrid,65990,37
+AI-1040,Data Scientist,Mid-Level,Onsite,116576,49
+AI-1041,AI Engineer,Mid-Level,Remote,129029,41
+AI-1042,Machine Learning Engineer,Senior,Hybrid,154882,52
+AI-1043,AI Engineer,Mid-Level,Remote,122335,41
+AI-1044,AI Engineer,Senior,Onsite,155212,44
+AI-1045,AI Engineer,Senior,Remote,158380,45
+AI-1046,Machine Learning Engineer,Senior,Remote,161712,37
+AI-1047,NLP Engineer,Mid-Level,Hybrid,117847,38
+AI-1048,NLP Engineer,Entry-Level,Hybrid,78862,44
+AI-1049,Data Scientist,Mid-Level,Remote,122240,39
+AI-1050,Data Scientist,Senior,Onsite,154120,55
+AI-1051,Data Scientist,Mid-Level,Hybrid,113858,42
+AI-1052,AI Engineer,Mid-Level,Remote,118117,42
+AI-1053,Machine Learning Engineer,Mid-Level,Remote,116683,42
+AI-1054,AI Engineer,Senior,Remote,162514,37
+AI-1055,Data Scientist,Entry-Level,Hybrid,91112,49
+AI-1056,Machine Learning Engineer,Mid-Level,Onsite,98798,42
+AI-1057,Data Scientist,Entry-Level,Remote,68825,48
+AI-1058,AI Engineer,Entry-Level,Remote,96123,43
+AI-1059,Data Scientist,Entry-Level,Onsite,73018,48
+AI-1060,Machine Learning Engineer,Mid-Level,Remote,130135,39
+AI-1061,AI Engineer,Entry-Level,Remote,80100,49
+AI-1062,AI Engineer,Mid-Level,Remote,119979,37
+AI-1063,Machine Learning Engineer,Mid-Level,Hybrid,115972,40
+AI-1064,Machine Learning Engineer,Mid-Level,Onsite,107147,43
+AI-1065,AI Engineer,Mid-Level,Remote,127177,42
+AI-1066,Machine Learning Engineer,Mid-Level,Hybrid,134064,35
+AI-1067,NLP Engineer,Mid-Level,Onsite,110108,42
+AI-1068,AI Engineer,Senior,Remote,157285,45
+AI-1069,AI Engineer,Mid-Level,Hybrid,121896,44
+AI-1070,Data Scientist,Entry-Level,Remote,80978,44
+AI-1071,NLP Engineer,Mid-Level,Remote,113646,46
+AI-1072,NLP Engineer,Senior,Remote,165603,45
+AI-1073,AI Engineer,Senior,Hybrid,154814,45
+AI-1074,Data Scientist,Mid-Level,Remote,117593,41
+AI-1075,NLP Engineer,Mid-Level,Hybrid,101663,40
+AI-1076,AI Engineer,Mid-Level,Hybrid,123992,44
+AI-1077,AI Engineer,Mid-Level,Remote,105279,49
+AI-1078,Data Scientist,Mid-Level,Remote,118303,39
+AI-1079,Machine Learning Engineer,Entry-Level,Remote,76533,42
+AI-1080,Data Scientist,Mid-Level,Remote,103415,36
+AI-1081,Data Scientist,Senior,Onsite,144686,47
+AI-1082,AI Engineer,Senior,Hybrid,165861,41
+AI-1083,AI Engineer,Mid-Level,Remote,116541,41
+AI-1084,AI Engineer,Entry-Level,Hybrid,83154,48
+AI-1085,NLP Engineer,Mid-Level,Remote,116254,43
+AI-1086,NLP Engineer,Entry-Level,Onsite,75792,42
+AI-1087,AI Engineer,Mid-Level,Onsite,135206,43
+AI-1088,Data Scientist,Mid-Level,Hybrid,118978,42
+AI-1089,AI Engineer,Entry-Level,Onsite,76112,45
+AI-1090,Machine Learning Engineer,Entry-Level,Remote,63008,39
+AI-1091,Machine Learning Engineer,Entry-Level,Onsite,59698,43
+AI-1092,Data Scientist,Mid-Level,Remote,104438,49
+AI-1093,NLP Engineer,Senior,Remote,158411,40
+AI-1094,Data Scientist,Senior,Remote,141294,47
+AI-1095,NLP Engineer,Senior,Onsite,134381,38
+AI-1096,AI Engineer,Entry-Level,Onsite,77041,42
+AI-1097,Data Scientist,Senior,Onsite,147495,35
+AI-1098,AI Engineer,Senior,Hybrid,164692,37
+AI-1099,Machine Learning Engineer,Mid-Level,Remote,121938,50
+AI-1100,Data Scientist,Mid-Level,Onsite,126485,49
+AI-1101,Data Scientist,Mid-Level,Remote,126912,45
+AI-1102,AI Engineer,Entry-Level,Remote,90467,35
+AI-1103,Machine Learning Engineer,Mid-Level,Onsite,116601,35
+AI-1104,Data Scientist,Mid-Level,Hybrid,98372,41
+AI-1105,Machine Learning Engineer,Senior,Remote,168981,36
+AI-1106,AI Engineer,Entry-Level,Remote,84932,38
+AI-1107,AI Engineer,Mid-Level,Onsite,133440,40
+AI-1108,AI Engineer,Entry-Level,Remote,77757,38
+AI-1109,AI Engineer,Entry-Level,Remote,70527,41
+AI-1110,Machine Learning Engineer,Mid-Level,Hybrid,111402,42
+AI-1111,Data Scientist,Senior,Remote,161810,39
+AI-1112,Data Scientist,Entry-Level,Remote,72799,35
+AI-1113,Machine Learning Engineer,Mid-Level,Remote,126811,38
+AI-1114,Data Scientist,Mid-Level,Hybrid,110976,38
+AI-1115,Machine Learning Engineer,Entry-Level,Remote,78504,41
+AI-1116,AI Engineer,Entry-Level,Remote,95497,45
+AI-1117,Data Scientist,Mid-Level,Remote,133994,46
+AI-1118,Data Scientist,Mid-Level,Remote,107995,36
+AI-1119,Machine Learning Engineer,Mid-Level,Remote,120221,42
+AI-1120,AI Engineer,Entry-Level,Remote,76794,40
