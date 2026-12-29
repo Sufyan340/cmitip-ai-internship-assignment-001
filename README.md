@@ -60,3 +60,19 @@ Assignment-001/
 | **4. Testing & Quality Assurance** | Generates unit tests, edge-case fixtures, and synthetic datasets to catch regressions quickly. | Passing AI-written tests does not guarantee correctness if the test assertions share the same flawed assumptions. |
 | **5. Code Review & Debugging** | Explains stack traces, spots common anti-patterns, and summarizes pull request diffs for faster reviews. | Final merge approval requires human ownership over maintainability and domain correctness. |
 | **6. Deployment & Maintenance** | Assists in writing Dockerfiles, CI/CD pipelines, monitoring alerts, and clear user/developer documentation. | Production secrets, access controls, and live rollouts require strict human oversight. |
+
+---
+
+## Request-Response Architecture: Browser to Database & Back
+
+When a user interacts with a web application, a single action travels through four core layers before returning a result:
+
+```text
+[Browser / Frontend]  --(1. HTTP Request)-->  [Backend API Server]  --(2. SQL/ORM Query)-->  [Database]
+[Browser / Frontend] <--(4. JSON + UI Update)-- [Backend API Server] <--(3. Raw Data Rows)---- [Database]
+```
+
+1. **Browser (Client Request):** The user triggers an action (e.g., searching for AI engineer salaries). The browser constructs an HTTP request (`GET /api/salaries?role=AI`) with headers and sends it over HTTPS to the server.
+2. **Backend API (Validation & Business Logic):** The API framework (such as FastAPI or Django) receives the request, authenticates the user, validates input parameters, and translates the request into a structured database query.
+3. **Database (Storage & Retrieval):** The database engine (such as PostgreSQL) parses the query, uses indexes to locate matching records efficiently, and returns the raw rows back to the API layer.
+4. **API to Browser (Serialization & Rendering):** The API formats the raw database rows into a clean **JSON response** with an HTTP status code (`200 OK`), and the browser's JavaScript updates the user interface to display the results.
